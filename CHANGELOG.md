@@ -1,5 +1,11 @@
 # 版本记录
 
+## 1.11.10
+
+- 只更新手机资料（上市年份）：新增 2025–2026 年新机型的上市年份，包括 Honor 600 / 600 Pro / 600 Lite / 600 Smart、iPhone 18 Pro / Pro Max / Duo、OPPO A7 Pro / A6K / A6X、Motorola Edge 70 / G57 / G67 / G77 / G87、Redmi Note 17 系列 / 17 / 17C / A7 Pro；并补全其他常见机型的上市年份（部分来自常见的网上机型资料，各地区上市时间可能不同）。
+- 「14 max」「17 air」等供应商写法分别识别为 iPhone 14 Plus 和 iPhone Air。
+- 其他功能与 1.11.6 相同。
+
 ## 1.11.6
 
 - 修复：点「导入进货 Excel」「导出收银表格」、进货窗口的「从 Excel 导入」「保存并导出收银表格」以及批量导出条码的「导出 Excel」时，不弹出选择文件窗口，直接报错「expected str, bytes or os.PathLike object, not bool」。现在会正常弹出文件选择窗口；没填卖价的表也能导入进货窗口。
